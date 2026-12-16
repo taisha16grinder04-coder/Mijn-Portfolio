@@ -3,20 +3,25 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
-        <title>OVer mij</title>
+        <title>Over mij</title>
         <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
 
         <header class="navbar">
-            
-            <nav>
-                <a href="index.html">Home</a>
-                <a href="skills.html">Mijn vaardigheden</a>
-                <a href="about.html">Over mij</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-        </header>
+    <a class="logo" href="index.html" aria-label="Naar de homepage">
+        <img src="images/Pastel  Emblem.png" alt="Portfolio-logo">
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu openen" aria-expanded="false">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="Hoofdnavigatie">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Mijn vaardigheden</a>
+        <a href="about.html">Over mij</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button">🌙 Donkere modus</button>
+</header>
 
         <main>
             <section class="intro">

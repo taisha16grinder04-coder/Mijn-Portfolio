@@ -5,26 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mijn Portfolio</title>
     <link rel="stylesheet" href="style.css">
-</head>
+    <script src="script.js" defer></script>
+    </head>
 <body>
     
     <header class="navbar">
-        <a class="logo" href="index.html">
-            <img src="images/Pastel  Emblem.png" alt="Mijn profielfoto" style="width: 50px;">
-            </a>
-
-<nav>
-<a href="index.html">Home</a>
-<a href="skills.html">Mijn vaardigheden</a>
-<a href="contact.html">Contact</a>
-<a href="about.html">Over mij</a>
-</nav>
+    <a class="logo" href="index.html" aria-label="Naar de homepage">
+        <img src="images/Pastel  Emblem.png" alt="Portfolio-logo">
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu openen" aria-expanded="false">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="Hoofdnavigatie">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Mijn vaardigheden</a>
+        <a href="about.html">Over mij</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button">🌙 Donkere modus</button>
 </header>
 
 <main>
     <section class="hero">
         <div class="hero-text">
-        <h1>Welkom op mijn portfolio</h1>
+        <h1 id="welcomeGreeting">Welkom op mijn portfolio</h1>
 
         <p>Hallo! Mijn naam is Taisha Grinder Ik leer websites bouwen en vind het leuk om creatief bezig te zijn.</p>
         <p>Op deze website kin je mijn vaardigheden,projecten en interesses ontdekken.</p>
@@ -36,22 +38,24 @@
         
 </section>
 
+<section class="countdown-section" aria-labelledby="countdownTitle">
+    <h2 id="countdownTitle">Aftellen tot de deadline</h2>
+    <p id="countdown">Vul de deadline in script.js in.</p>
+</section>
+
 <section class="cards">
 
     <article class="card">
-        <div class="card">
             <img class="card-image"
             src="images/Project Icon.png"
             alt="Mijn projecten">
         <h2>Mijn projecten</h2>
         <p>
             Bekijk de projecten die ik heb gemaakt en ontdek wat ik heb geleerd.
-            </p> 
-        </div>
+            </p>
     </article>  
     
     <article class="card">
-        <div class="card">
           <img class="card-image"
         src="images/User Gear Icon.png"
         alt="Mijn vaardigheden">
@@ -60,12 +64,10 @@
             Ontdek wat ik kan en welke vaardigheden
             ik verder wil ontwikkelen.
         </p>
-        <a href="skills.html">Bekijk mijn vaardigheden</a>  
-        </div>
+        <a href="skills.html">Bekijk mijn vaardigheden</a>
     </article>   
     
     <article class="card">
-        <div class="card">
             <img class="card-image"
             src="images/Profile Icon.png"
             alt="Over mij">
@@ -74,9 +76,7 @@
             Lees meer over wie ik ben, mijn interesses
             en mijn toekomstplanned.
         </p>
-        <a href="about.html">Lees meer</a> 
-        </div>
-        
+        <a href="about.html">Lees meer</a>
     </article>
 
 </section>    
